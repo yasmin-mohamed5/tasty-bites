@@ -23,7 +23,7 @@ body{
     align-items: center;
     flex-wrap: wrap;
     justify-content:space-between; 
-    position:fixed;  /* keeps it at top by default */
+    position:fixed;
     width: 100%;
     background-color: white;
 }
